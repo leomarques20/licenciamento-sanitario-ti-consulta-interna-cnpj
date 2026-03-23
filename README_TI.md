@@ -9,7 +9,7 @@ Para handover tecnico completo (arquitetura, deploy, seguranca, operacao, troubl
 ## Resumo rapido
 
 - Frontend estatico em `public/`.
-- Backend em `server.js` (Node.js) com endpoint interno `/api/cnpj`.
+- Consulta de CNPJ feita no frontend a partir de arquivos locais em `public/dados/cnpj/` (sem dependencia de API externa).
 - Base interna de CNPJ-MG em `public/dados/cnpj/` (JSON deduplicado: `estabelecimentos` + `empresas`).
 - Saude: `/healthz` e `/readyz`.
 - Inicializacao:
