@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "format": "deduplicated-v2",
+  "shardCompression": "br",
+  "keepJson": false,
+  "competencia": "2026-02-20",
+  "origem": "https://dados-abertos-rf-cnpj.casadosdados.com.br/arquivos/2026-02-20/",
+  "registrosMG": 7593755,
+  "empresasMG": 7309613,
+  "estabelecimentosShards": [
+    "cnpj_estab_shard_0.json",
+    "cnpj_estab_shard_1.json",
+    "cnpj_estab_shard_2.json",
+    "cnpj_estab_shard_3.json",
+    "cnpj_estab_shard_4.json",
+    "cnpj_estab_shard_5.json",
+    "cnpj_estab_shard_6.json",
+    "cnpj_estab_shard_7.json",
+    "cnpj_estab_shard_8.json",
+    "cnpj_estab_shard_9.json"
+  ],
+  "empresasShards": [
+    "cnpj_empresas_shard_0.json",
+    "cnpj_empresas_shard_1.json",
+    "cnpj_empresas_shard_2.json",
+    "cnpj_empresas_shard_3.json",
+    "cnpj_empresas_shard_4.json",
+    "cnpj_empresas_shard_5.json",
+    "cnpj_empresas_shard_6.json",
+    "cnpj_empresas_shard_7.json",
+    "cnpj_empresas_shard_8.json",
+    "cnpj_empresas_shard_9.json"
+  ],
+  "fields": {
+    "estabelecimento": {
+      "value": "[m, p, s?]",
+      "m": "municipio IBGE (6 digitos, inteiro ou null)",
+      "p": "CNAE principal (7 digitos)",
+      "s": "CNAEs secundarios em string csv (opcional)"
+    },
+    "empresa": {
+      "key": "basico (8 digitos)",
+      "value": "razao social"
+    }
+  }
+}

@@ -1,0 +1,2266 @@
+[
+  {
+    "cnae": "0892-4/03",
+    "descricao": "Refino e outros tratamentos do sal",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1031-7/00",
+    "descricao": "Fabricação de conservas de frutas",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1032-5/01",
+    "descricao": "Fabricação de conservas de palmito",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1032-5/99",
+    "descricao": "Fabricação de conservas de legumes e outros vegetais, exceto palmito",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1033-3/02",
+    "descricao": "Fabricação de sucos de frutas, hortaliças e legumes, exceto concentrados",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1041-4/00",
+    "descricao": "Fabricação de óleos vegetais em bruto, exceto óleo de milho",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1042-2/00",
+    "descricao": "Fabricação de óleos vegetais refinados, exceto óleo de milho",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1043-1/00",
+    "descricao": "Fabricação de margarina e outras gorduras vegetais e de óleos não-comestíveis de animais",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1053-8/00",
+    "descricao": "Fabricação de sorvetes e outros gelados comestíveis",
+    "observacao": "Se microempresa,empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 ANVISA. (Ver Elenco C para fabricante de grande porte) | Se fabricante de alimentos de grande porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco B para microempresa, empresa de pequeno e médio porte)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1061-9/01",
+    "descricao": "Beneficiamento de arroz",
+    "observacao": "Se o beneficiamento for artesanal. (Ver Elenco C se o beneficiamento for industrial) | Se o beneficiamento for industrial. (Ver Elenco A se o beneficiamento for artesanal)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O beneficiamento é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1061-9/02",
+    "descricao": "Fabricação de produtos do arroz",
+    "observacao": "Se a produção for artesanal. (Ver Elenco C se a produção for industrial) | Se a produção for industrial. (Ver Elenco A se aprodução for artesanal)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1062-7/00",
+    "descricao": "Moagem de trigo e fabricação de derivados",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1063-5/00",
+    "descricao": "Fabricação de farinha de mandioca e derivados",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1064-3/00",
+    "descricao": "Fabricação de farinha de milho e derivados, exceto óleos de milho",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1065-1/01",
+    "descricao": "Fabricação de amidos e féculas de vegetais",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1065-1/02",
+    "descricao": "Fabricação de óleo de milho em bruto",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1065-1/03",
+    "descricao": "Fabricação de óleo de milho refinado",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1069-4/00",
+    "descricao": "Moagem e fabricação de produtos de origem vegetal não especificados anteriormente",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 - ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1071-6/00",
+    "descricao": "Fabricação de açúcar em bruto",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 - ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1072-4/01",
+    "descricao": "Fabricação de açúcar de cana refinado",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1072-4/02",
+    "descricao": "Fabricação de açúcar de cereais (dextrose) e de beterraba",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1081-3/01",
+    "descricao": "Beneficiamento de café",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "1081-3/02",
+    "descricao": "Torrefação e moagem de café",
+    "observacao": "Se a produção for artesanal. (Ver Elenco C se a produção for industrial) | Se a produção for industrial. (Ver Elenco A se a produção for artesanal)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1082-1/00",
+    "descricao": "Fabricação de produtos à base de café",
+    "observacao": "Se a produção for artesanal. (Ver Elenco C se a produção for industrial) | Se a produção for industrial. (Ver Elenco A se a produção for artesanal)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1091-1/01",
+    "descricao": "Fabricação deprodutos de panificação industrial",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 - ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1091-1/02",
+    "descricao": "Fabricação de produtos de padaria e confeitaria com predominância de produção própria",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "1092-9/00",
+    "descricao": "Fabricação de biscoitos e bolachas",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1093-7/01",
+    "descricao": "Fabricação de produtos derivados do cacau e de chocolates",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1093-7/02",
+    "descricao": "Fabricação de frutas cristalizadas, balas e semelhantes",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1094-5/00",
+    "descricao": "Fabricação de massas alimentícias",
+    "observacao": "Se a produção for artesanal. (Ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1095-3/00",
+    "descricao": "Fabricação de especiarias, molhos, temperos e condimentos",
+    "observacao": "Se a produção for artesanal. (Ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1096-1/00",
+    "descricao": "Fabricação de alimentos e pratos prontos",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 - ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1099-6/02",
+    "descricao": "Fabricação de pós alimentícios",
+    "observacao": "Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 ANVISA. (Ver Elenco C para fabricante de grande porte) | Se fabricante de alimentos de grande porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco B para microempresa, empresa de pequeno e médio porte)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1099-6/03",
+    "descricao": "Fabricação de fermentos e leveduras",
+    "observacao": "Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco C para fabricante de grande porte) | Se fabricante de alimentos de grande porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco B para microempresa, empresa de pequeno e médio porte)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1099-6/04",
+    "descricao": "Fabricação de gelo comum",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "1099-6/05",
+    "descricao": "Fabricação de produtos para infusão (chá, mate, etc.)",
+    "observacao": "Se a produção for artesanal. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 - ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1099-6/06",
+    "descricao": "Fabricação de adoçantes naturais e artificiais",
+    "observacao": "Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 ANVISA. Ver Elenco C para fabricante de grande porte) | Se fabricante de alimentos de grande porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco B para microempresa, empresa de pequeno e médio porte)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1099-6/07",
+    "descricao": "Fabricação de alimentos dietéticos e complementos alimentares",
+    "observacao": "Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco C para fabricante de grande porte) | Se fabricante de alimentos de grande porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco B para microempresa, empresa de pequeno e médio porte)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1099-6/99",
+    "descricao": "Fabricação de outros produtos alimentícios não especificados anteriormente",
+    "observacao": "Se a produção for artesanal e/ou de alimento dispensado de registro sanitário. (Ver Elenco B se microempresa, empresa de pequeno e médio porte e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA. (Ver Elenco A se a produção for artesanale/oudealimento dispensado de registro sanitário e ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco A se a produção for artesanal e/ou de alimento dispensado de registro sanitário e ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "A produção é artesanal ou o alimento é dispensado de registro sanitário?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "A"
+          },
+          {
+            "value": "NÃO",
+            "elenco": ""
+          }
+        ]
+      },
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1106-7/20",
+    "descricao": "Transporte rodoviário de produtos perigosos",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "1121-6/00",
+    "descricao": "Fabricação de águas envasadas",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1122-4/04",
+    "descricao": "Fabricação de bebidas isotônicas",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1122-4/99",
+    "descricao": "Fabricação de outras bebidas não-alcoólicas não especificadas anteriormente",
+    "observacao": "Se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 –ANVISA. (Ver Elenco C se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA) | Se fabricante de alimentos de grande porte, conforme os critérios da Resolução 222/2006 – ANVISA. (Ver Elenco B se microempresa, empresa de pequeno e médio porte conforme os critérios da Resolução 222/2006 -ANVISA)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O estabelecimento é micro, pequeno ou médio porte?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "B"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "C"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "1209-5/01",
+    "descricao": "Armazéns gerais - emissão de warrant",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "1731-1/00",
+    "descricao": "Fabricação de embalagens de papel",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1732-0/00",
+    "descricao": "Fabricação de embalagens de cartolina e papel-cartão",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1733-8/00",
+    "descricao": "Fabricação de chapas e de embalagens de papelão ondulado",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1742-7/01",
+    "descricao": "Fabricação de fraldas descartáveis",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "1742-7/02",
+    "descricao": "Fabricação de absorventes higiênicos",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2014-2/00",
+    "descricao": "Fabricação de gases industriais",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2019-3/99",
+    "descricao": "Fabricação de outros produtos químicos inorgânicos não especificados anteriormente",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2029-1/00",
+    "descricao": "Fabricação de produtos químicos orgânicos não especificados anteriormente",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2052-5/00",
+    "descricao": "Fabricação de desinfestantes domissanitários",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2061-4/00",
+    "descricao": "Fabricação de sabões e detergentes sintéticos",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2062-2/00",
+    "descricao": "Fabricação de produtos de limpeza e polimento",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2063-1/00",
+    "descricao": "Fabricação de cosméticos, produtos de perfumaria e de higiene pessoal",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2071-1/00",
+    "descricao": "Fabricação de tintas, vernizes, esmaltes e lacas",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2091-6/00",
+    "descricao": "Fabricação de adesivos e selantes",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2093-2/00",
+    "descricao": "Fabricação de aditivos de uso industrial",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2110-6/00",
+    "descricao": "Fabricação de produtos farmoquímicos",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2123-8/00",
+    "descricao": "Fabricação de preparações farmacêuticas",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2219-6/00",
+    "descricao": "Fabricação de artefatos de borracha não especificados anteriormente",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2222-6/00",
+    "descricao": "Fabricação de embalagens de material plástico",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2312-5/00",
+    "descricao": "Fabricação de embalagens de vidro",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2591-8/00",
+    "descricao": "Fabricação de embalagens metálicas",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2660-4/00",
+    "descricao": "Fabricação de aparelhos eletromédicos e Eletroterapêuticos e equipamentos de irradiação",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "2829-1/99",
+    "descricao": "Fabricação de outras máquinas e equipamentos de uso geral não especificados anteriormente, peças e acessórios",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3092-0/00",
+    "descricao": "Fabricação de bicicletas e triciclos não motorizados, peças e acessórios",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/01",
+    "descricao": "Fabricação de instrumentos não-eletrônicos e utensílios para uso médico, cirúrgico, odontológico e de laboratório",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/02",
+    "descricao": "Fabricação de mobiliário para uso médico, cirúrgico, odontológico e de laboratório",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/03",
+    "descricao": "Fabricação de aparelhos e utensílios para correção de defeitos físicos e aparelhos ortopédicos em geral sob encomenda",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/04",
+    "descricao": "Fabricação de aparelhos e utensílios para correção de defeitos físicos e aparelhos ortopédicos em geral, exceto sob encomenda",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/05",
+    "descricao": "Fabricação de materiais para medicina e odontologia",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/06",
+    "descricao": "Serviços de prótese dentária",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/07",
+    "descricao": "Fabricação de artigos ópticos",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3250-7/09",
+    "descricao": "Serviço de laboratório óptico",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "3291-4/00",
+    "descricao": "Fabricação de escovas, pincéis e vassouras",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3292-2/02",
+    "descricao": "Fabricação de equipamentos e acessórios para segurança pessoal e profissional",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "3312-1/03",
+    "descricao": "Manutenção e reparação de aparelhos eletromédicos e eletroterapêuticos e equipamentos de irradiação",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "3600-6/02",
+    "descricao": "Distribuição de água por caminhões",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4621-4/00",
+    "descricao": "Comércio atacadista de café em grão",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4622-2/00",
+    "descricao": "Comércio atacadista de soja",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4623-1/05",
+    "descricao": "Comércio atacadista de cacau",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4631-1/00",
+    "descricao": "Comércio atacadista de leite e laticínios",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4632-0/01",
+    "descricao": "Comércio atacadista de cereais e leguminosas beneficiados",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4632-0/02",
+    "descricao": "Comércio atacadista de farinhas, amidos e féculas",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4632-0/03",
+    "descricao": "Comércio atacadista de cereais e leguminosas beneficiados, farinhas, amidos e féculas, com atividade de fracionamento e acondicionamento associada",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4633-8/01",
+    "descricao": "Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4633-8/02",
+    "descricao": "Comércio atacadista de aves vivas e ovos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4634-6/01",
+    "descricao": "Comércio atacadista de carnes bovinas e suínas e derivados",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4634-6/02",
+    "descricao": "Comércio atacadista de aves abatidas e derivados",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4634-6/03",
+    "descricao": "Comércio atacadista de pescados e frutos do mar",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4634-6/99",
+    "descricao": "Comércio atacadista de carnes e derivados de outros animais",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4635-4/01",
+    "descricao": "Comércio atacadista de água mineral",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4635-4/02",
+    "descricao": "Comércio atacadista de cerveja, chope e refrigerante",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4635-4/03",
+    "descricao": "Comércio atacadista de bebidas com Atividade de fracionamento e acondicionamento associada",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4635-4/99",
+    "descricao": "Comércio atacadista deb ebidas não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/01",
+    "descricao": "Comércio atacadista de café torrado, moído e solúvel",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/02",
+    "descricao": "Comércio atacadista de açúcar",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/03",
+    "descricao": "Comércio atacadista de óleos e gorduras",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/04",
+    "descricao": "Comércio atacadista de pães, bolos, biscoitos e similares",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/05",
+    "descricao": "Comércio atacadista de massas alimentícias",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/06",
+    "descricao": "Comércio atacadista de sorvetes",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/07",
+    "descricao": "Comércio atacadista de chocolates, confeitos, balas, bombons e semelhantes",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4637-1/99",
+    "descricao": "Comércio atacadista especializado em outros produto salimentícios não especificados anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4639-7/01",
+    "descricao": "Comércio atacadista de produtos alimentícios em geral",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4639-7/02",
+    "descricao": "Comércio atacadista de produtos alimentícios em geral, com atividade de fracionamento e acondicionamento associada",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4644-3/01",
+    "descricao": "Comércio atacadista de medicamentos e drogas de uso humano",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4645-1/01",
+    "descricao": "Comércio atacadista de instrumentos e materiais parausomédico,cirúrgico, hospitalar e de laboratórios",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4645-1/02",
+    "descricao": "Comércio atacadista de próteses e artigos de ortopedia",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4645-1/03",
+    "descricao": "Comércio atacadista de produtos odontológicos",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4646-0/01",
+    "descricao": "Comércio atacadista de cosméticos e produtos de perfumaria",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4646-0/02",
+    "descricao": "Comércio atacadista de produtos de higiene pessoal",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4649-4/08",
+    "descricao": "Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4649-4/09",
+    "descricao": "Comércio atacadista de produtos de higiene, limpeza e conservação domiciliar, com atividade de fracionamento e acondicionamento associada",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4664-8/00",
+    "descricao": "Comércio atacadista de máquinas, aparelhos e equipamentos para uso odonto-médicohospitalar; partes e peças",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4691-5/00",
+    "descricao": "Comércio atacadista de mercadorias em geral,com predominância de produtos alimentícios",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4711-3/01",
+    "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - hipermercados",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4711-3/02",
+    "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - supermercados",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4712-1/00",
+    "descricao": "Comércio varejista de mercadorias em geral, com predominância de produtos alimentícios - minimercados, mercearias e armazéns",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4721-1/02",
+    "descricao": "Padaria e confeitaria com predominância de revenda",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4721-1/03",
+    "descricao": "Comércio varejista de laticínios e frios",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4721-1/04",
+    "descricao": "Comércio varejista de doces, balas, bombons e semelhantes",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4722-9/01",
+    "descricao": "Comércio varejista de carnes - açougues",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4722-9/02",
+    "descricao": "Peixaria",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4723-7/00",
+    "descricao": "Comércio varejista de bebidas",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4724-5/00",
+    "descricao": "Comércio varejista de hortifrutigranjeiros",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4729-6/01",
+    "descricao": "Tabacaria",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4729-6/02",
+    "descricao": "Comércio varejista de mercadorias em lojas de conveniência",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4729-6/99",
+    "descricao": "Comércio varejista de produtos alimentícios em geral ou especializado em produtos alimentícios não especificado anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4771-7/01",
+    "descricao": "Comércio varejista de produtos farmacêuticos, sem manipulação de fórmulas",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4771-7/02",
+    "descricao": "Comércio varejista deprodutos farmacêuticos, com manipulação de fórmulas",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4771-7/03",
+    "descricao": "Comércio varejista deprodutos farmacêuticos homeopáticos",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4772-5/00",
+    "descricao": "Comércio varejista de cosméticos, produtos de perfumaria e de higiene pessoal",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4773-3/00",
+    "descricao": "Comércio varejista de artigos médicos e ortopédicos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4774-1/00",
+    "descricao": "Comércio varejista de artigos de óptica",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4789-0/05",
+    "descricao": "Comércio varejista de produtos saneantes domissanitários",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4789-0/99",
+    "descricao": "Comércio varejista de outros produtos não especificados anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "4911-6/00",
+    "descricao": "Transporte ferroviário de carga",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "4930-2/02",
+    "descricao": "Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal, interestadual e internacional",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "5021-0/01",
+    "descricao": "Transporte por navegação interior de carga, municipal, exceto travessia",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "5021-0/02",
+    "descricao": "Transporte por navegação interior de carga, intermunicipal, interestadual e internacional, exceto travessia",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "5120-0/00",
+    "descricao": "Transporte aéreo de carga",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "5211-7/99",
+    "descricao": "Depósitos de mercadorias para terceiros, exceto armazéns gerais e guarda-móveis",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "5222-2/00",
+    "descricao": "Terminais rodoviários e ferroviários",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5310-5/01",
+    "descricao": "Atividades do Correio Nacional",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5310-5/02",
+    "descricao": "Atividades de franqueadas e permissionárias do Correio Nacional",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5320-2/01",
+    "descricao": "Serviços de malote não realizados pelo Correio Nacional",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5320-2/02",
+    "descricao": "Serviços de entrega rápida",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5510-8/01",
+    "descricao": "Hotéis",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5510-8/02",
+    "descricao": "Apart-hotéis",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5510-8/03",
+    "descricao": "Motéis",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5590-6/01",
+    "descricao": "Albergues, exceto assistenciais",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5590-6/02",
+    "descricao": "Campings",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5590-6/03",
+    "descricao": "Pensões (alojamento)",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5590-6/99",
+    "descricao": "Outros alojamentos não especificados anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5611-2/01",
+    "descricao": "Restaurantes e similares",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5611-2/03",
+    "descricao": "Lanchonetes, casas de chá, de sucos e similares",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5611-2/04",
+    "descricao": "Bares e outros estabelecimentos especializados em servir bebidas, sem entretenimento",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5611-2/05",
+    "descricao": "Bares e outros estabelecimentos especializados em servir bebidas, com entretenimento",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5612-1/00",
+    "descricao": "Serviços ambulantes de alimentação",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5620-1/01",
+    "descricao": "Fornecimento de alimentos preparados preponderantemente para empresas",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5620-1/02",
+    "descricao": "Serviços de alimentação para eventos e recepções - bufê",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5620-1/03",
+    "descricao": "Cantinas - serviços de alimentação privativos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "5620-1/04",
+    "descricao": "Fornecimento de alimentos preparados preponderantemente para consumo domiciliar",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "6202-3/00",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador customizáveis",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "6203-1/00",
+    "descricao": "Desenvolvimento e licenciamento de programas de computador não-customizáveis",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "7120-1/00",
+    "descricao": "Testes e análises técnicas",
+    "observacao": "Se laboratório de controle de qualidade – laboratório analítico. (Ver Elenco C para laboratórios de ensaios clínicos) | Se laboratório de ensaios clínicos. (Ver Elenco B para laboratórios de controle de qualidade – laboratório analítico)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O laboratório realiza ensaios clínicos?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "C"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "B"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "7210-0/00",
+    "descricao": "Pesquisa e desenvolvimento experimental em ciências físicas e naturais",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "7500-1/00",
+    "descricao": "Atividades veterinárias",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "7729-2/03",
+    "descricao": "Aluguel de material médico",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "7739-0/02",
+    "descricao": "Aluguel de equipamentos científicos, médicos e hospitalares, sem operador",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8121-4/00",
+    "descricao": "Limpeza em prédios e em domicílios",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8122-2/00",
+    "descricao": "Imunização e controle de pragas urbanas",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8129-0/00",
+    "descricao": "Atividades de limpeza não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8292-0/00",
+    "descricao": "Envasamento e empacotamento sob contrato",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8511-2/00",
+    "descricao": "Educação infantil - creche",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8512-1/00",
+    "descricao": "Educação infantil - pré-escola",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8513-9/00",
+    "descricao": "Ensino fundamental",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8520-1/00",
+    "descricao": "Ensino médio",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8531-7/00",
+    "descricao": "Educação superior - graduação",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8532-5/00",
+    "descricao": "Educação superior - graduação e pós-graduação",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8533-3/00",
+    "descricao": "Educação superior - pós-graduação e extensão",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8541-4/00",
+    "descricao": "Educação profissional de nível técnico",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8542-2/00",
+    "descricao": "Educação profissional de nível tecnológico",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8591-1/00",
+    "descricao": "Ensino de esportes",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8610-1/01",
+    "descricao": "Atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8610-1/02",
+    "descricao": "Atividades de atendimento em pronto- socorro e unidades hospitalares para atendimento a urgências",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8621-6/01",
+    "descricao": "UTI móvel",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8621-6/02",
+    "descricao": "Serviços móveis de atendimento a urgências, exceto por UTI móvel",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8622-4/00",
+    "descricao": "Serviços de remoção de pacientes, exceto os serviços móveis de atendimento a urgências",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8630-5/01",
+    "descricao": "Atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8630-5/02",
+    "descricao": "Atividade médica ambulatorial com recursos para realização de exames complementares",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8630-5/03",
+    "descricao": "Atividade médica ambulatorial restrita a consultas",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8630-5/04",
+    "descricao": "Atividade odontológica",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8630-5/06",
+    "descricao": "Serviços de vacinação e imunização humana",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8630-5/07",
+    "descricao": "Atividades de reprodução humana assistida",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8630-5/99",
+    "descricao": "Atividades de atenção ambulatorial não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/01",
+    "descricao": "Laboratórios de anatomia patológica e citológica",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/02",
+    "descricao": "Laboratórios clínicos",
+    "observacao": "Se laboratório de laboratório de análises clínicas. (Ver Elenco C para laboratório de biologia molecular) | Se laboratório de biologia molecular. (Ver Elenco B para laboratório de análises clínicas)",
+    "elencoFixo": "",
+    "perguntas": [
+      {
+        "text": "O laboratório é de biologia molecular?",
+        "options": [
+          {
+            "value": "SIM",
+            "elenco": "C"
+          },
+          {
+            "value": "NÃO",
+            "elenco": "B"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "cnae": "8640-2/03",
+    "descricao": "Serviços de diálise e nefrologia",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/04",
+    "descricao": "Serviços de tomografia",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/05",
+    "descricao": "Serviços de diagnóstico por imagem com uso de radiação ionizante, exceto tomografia",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/06",
+    "descricao": "Serviços de ressonância magnética",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/07",
+    "descricao": "Serviços de diagnóstico por imagem sem uso de radiação ionizante, exceto ressonância magnética",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/08",
+    "descricao": "Serviços de diagnóstico por registro gráfico - ECG, EEG e outros exames análogos",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/09",
+    "descricao": "Serviços de diagnóstico por métodos ópticos - endoscopia e outros exames análogos",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/10",
+    "descricao": "Serviços de quimioterapia",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/11",
+    "descricao": "Serviços de radioterapia",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/12",
+    "descricao": "Serviços de hemoterapia",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/13",
+    "descricao": "Serviços de litotripsia",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/14",
+    "descricao": "Serviços de bancos de células e tecidos humanos",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8640-2/99",
+    "descricao": "Atividades de serviços de complementação diagnóstica e terapêutica não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/01",
+    "descricao": "Atividades de enfermagem",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/02",
+    "descricao": "Atividades de profissionais da nutrição",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/03",
+    "descricao": "Atividades de psicologia e psicanálise",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/04",
+    "descricao": "Atividades de fisioterapia",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/05",
+    "descricao": "Atividades de terapia ocupacional",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/06",
+    "descricao": "Atividades de fonoaudiologia",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/07",
+    "descricao": "Atividades de terapia de nutrição enteral e parenteral",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8650-0/99",
+    "descricao": "Atividades de profissionais da área de saúde não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8690-9/01",
+    "descricao": "Atividades de práticas integrativas e complementares em saúde humana",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8690-9/02",
+    "descricao": "Atividades de bancos de leite humano",
+    "observacao": "",
+    "elencoFixo": "C",
+    "perguntas": []
+  },
+  {
+    "cnae": "8690-9/03",
+    "descricao": "Atividades de acupuntura",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8690-9/04",
+    "descricao": "Atividades de podologia",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8690-9/99",
+    "descricao": "Outras atividades de atenção à saúde humana não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8711-5/01",
+    "descricao": "Clínicas e residências geriátricas",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8711-5/02",
+    "descricao": "Instituições de longa permanência para idosos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8711-5/03",
+    "descricao": "Atividades de assistência a deficientes físicos, imunodeprimidos e convalescentes",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "8711-5/04",
+    "descricao": "Centros de apoio a pacientes com câncer e com AIDS",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8711-5/05",
+    "descricao": "Condomínios residenciais para idosos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8712-3/00",
+    "descricao": "Atividades de fornecimento de infra-estrutura de apoio e assistência a paciente no domicílio",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8720-4/01",
+    "descricao": "Atividades de centros de assistência psicossocial",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8720-4/99",
+    "descricao": "Atividades de assistência psicossocial e à saúde a portadores de distúrbios psíquicos, deficiência mental e dependência química não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8730-1/01",
+    "descricao": "Orfanatos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8730-1/02",
+    "descricao": "Albergues assistenciais",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8730-1/99",
+    "descricao": "Atividades de assistência social prestadas em residências coletivas e particulares não especificadas anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "8800-6/00",
+    "descricao": "Serviços de assistência social sem alojamento",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9312-3/00",
+    "descricao": "Clubes sociais, esportivos e similares",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9313-1/00",
+    "descricao": "Atividades de condicionamento físico",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9321-2/00",
+    "descricao": "Parques de diversão e parques temáticos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9601-7/01",
+    "descricao": "Lavanderias",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9601-7/03",
+    "descricao": "Toalheiros",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9602-5/01",
+    "descricao": "Cabeleireiros, manicure e pedicure",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9602-5/02",
+    "descricao": "Atividades de estética e outros serviços de cuidados com a beleza",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9603-3/01",
+    "descricao": "Gestão e manutenção de cemitérios",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9603-3/02",
+    "descricao": "Serviços de cremação",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9603-3/03",
+    "descricao": "Serviços de sepultamento",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9603-3/04",
+    "descricao": "Serviços de funerárias",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9603-3/05",
+    "descricao": "Serviços de somatoconservação",
+    "observacao": "",
+    "elencoFixo": "B",
+    "perguntas": []
+  },
+  {
+    "cnae": "9603-3/99",
+    "descricao": "Atividades funerárias e serviços relacionados não especificados anteriormente",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9609-2/05",
+    "descricao": "Atividades de sauna e banhos",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  },
+  {
+    "cnae": "9609-2/06",
+    "descricao": "Serviços de tatuagem e colocação de piercing",
+    "observacao": "",
+    "elencoFixo": "A",
+    "perguntas": []
+  }
+]
