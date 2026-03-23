@@ -1,4 +1,4 @@
-import { CONFIG } from './config.js';
+import { CONFIG } from './config.js?v=20260323-1';
 
 const STORAGE = window.__safeStorage || window.localStorage;
 
@@ -14,8 +14,11 @@ const state = {
     dispensaProjetoCondicional: {},
     cnaeKeywordIndex: new Map(),
     municipiosIbge: {},
+    municipiosIbgeCodeNameMap: new Map(),
     roteiros: {},
     legislacoes: {},
+    cnpjManifest: null,
+    cnpjShardCache: new Map(),
     lastRenderedResult: null
 };
 
@@ -223,6 +226,251 @@ function formatarCnaePorDigitos(digits7) {
     const d = String(digits7 || '').replace(/\D/g, '');
     if (d.length !== 7) return null;
     return d.replace(/(\d{4})(\d)(\d{2})/, '$1-$2/$3');
+}
+
+function normalizarDigitos(value, maxLen = Infinity) {
+    const digits = String(value || '').replace(/\D/g, '');
+    if (!Number.isFinite(maxLen) || maxLen <= 0) return digits;
+    return digits.slice(0, maxLen);
+}
+
+function normalizarMunicipioCode(value) {
+    return normalizarDigitos(value, 6);
+}
+
+function isCnpjValido(cnpj) {
+    if (!/^\d{14}$/.test(cnpj)) return false;
+    if (/^(\d)\1{13}$/.test(cnpj)) return false;
+
+    const calc = (base, factors) => {
+        let sum = 0;
+        for (let i = 0; i < factors.length; i += 1) {
+            sum += Number(base[i]) * factors[i];
+        }
+        const mod = sum % 11;
+        return mod < 2 ? 0 : 11 - mod;
+    };
+
+    const d1 = calc(cnpj, [5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2]);
+    const d2 = calc(cnpj, [6, 5, 4, 3, 2, 9, 8, 7, 6, 5, 4, 3, 2]);
+    return d1 === Number(cnpj[12]) && d2 === Number(cnpj[13]);
+}
+
+function getCnpjShardId(cnpj) {
+    return String(cnpj || '').slice(0, 1) || '0';
+}
+
+function getEmpresaShardIdByBasico(basico) {
+    return String(basico || '').slice(0, 1) || '0';
+}
+
+function getManifestShardName(manifest, key, shardId, fallbackPrefix) {
+    const list = Array.isArray(manifest?.[key]) ? manifest[key] : null;
+    const idx = Number(shardId);
+    if (list && Number.isInteger(idx) && idx >= 0 && idx < list.length && list[idx]) {
+        return String(list[idx]);
+    }
+    return `${fallbackPrefix}${shardId}.json`;
+}
+
+function buildShardCandidates(fileName) {
+    const base = String(fileName || '').trim();
+    if (!base) return [];
+    const candidates = [base];
+    if (base.endsWith('.json')) {
+        candidates.unshift(`${base}.gz`);
+    }
+    return [...new Set(candidates)];
+}
+
+async function parseJsonResponse(response, requestUrl) {
+    if (requestUrl.endsWith('.gz')) {
+        if (typeof DecompressionStream === 'undefined') {
+            throw new Error('Navegador sem suporte para leitura de base de CNPJ compactada.');
+        }
+        const stream = response.body?.pipeThrough(new DecompressionStream('gzip'));
+        if (!stream) {
+            throw new Error('Falha ao ler base interna de CNPJ compactada.');
+        }
+        const jsonText = await new Response(stream).text();
+        return jsonText ? JSON.parse(jsonText) : {};
+    }
+    return response.json();
+}
+
+async function fetchCnpjShardData(fileName) {
+    const candidates = buildShardCandidates(fileName);
+    let lastStatus = 404;
+
+    for (const candidate of candidates) {
+        if (state.cnpjShardCache.has(candidate)) {
+            return state.cnpjShardCache.get(candidate);
+        }
+
+        const url = `${CONFIG.CNPJ_DADOS_BASE_URL}/${candidate}`;
+        const response = await fetch(url, { cache: 'force-cache' });
+        if (response.status === 404) {
+            lastStatus = 404;
+            continue;
+        }
+        if (!response.ok) {
+            throw new Error(`Falha ao carregar base interna de CNPJ (HTTP ${response.status}).`);
+        }
+
+        const parsed = await parseJsonResponse(response, url);
+        const safeParsed = parsed && typeof parsed === 'object' ? parsed : {};
+        state.cnpjShardCache.set(candidate, safeParsed);
+        return safeParsed;
+    }
+
+    if (lastStatus === 404) {
+        return {};
+    }
+    throw new Error('Falha ao carregar base interna de CNPJ.');
+}
+
+function parseSecondaryCnaeCodes(value) {
+    if (!value) return [];
+    const source = Array.isArray(value) ? value : String(value).split(',');
+    const result = [];
+    const seen = new Set();
+
+    source.forEach((item) => {
+        const code = normalizarDigitos(
+            item && typeof item === 'object' ? item.codigo || item.code || item.cnae : item,
+            7
+        );
+        if (!code || seen.has(code)) return;
+        seen.add(code);
+        result.push(code);
+    });
+
+    return result;
+}
+
+function findRawRecordInShard(shardData, cnpj) {
+    if (Array.isArray(shardData)) {
+        return shardData.find((item) => normalizarDigitos(item?.cnpj, 14) === cnpj) || null;
+    }
+    if (!shardData || typeof shardData !== 'object') return null;
+    return Object.prototype.hasOwnProperty.call(shardData, cnpj) ? shardData[cnpj] : null;
+}
+
+function findRazaoSocialByBasico(shardData, basico) {
+    if (Array.isArray(shardData)) {
+        const found = shardData.find((item) => normalizarDigitos(item?.basico || item?.b, 8) === basico);
+        if (!found) return '';
+        return String(found.razaoSocial || found.razao_social || found.razao || found.nome_empresarial || found.valor || '').trim();
+    }
+
+    if (!shardData || typeof shardData !== 'object') return '';
+    if (!Object.prototype.hasOwnProperty.call(shardData, basico)) return '';
+
+    const value = shardData[basico];
+    if (typeof value === 'string') return value.trim();
+    if (value && typeof value === 'object') {
+        return String(value.razaoSocial || value.razao_social || value.razao || value.nome_empresarial || value.value || '').trim();
+    }
+    return '';
+}
+
+function normalizeDeduplicatedEstabRecord(rawRecord, cnpj) {
+    if (!rawRecord || typeof rawRecord !== 'object') return null;
+
+    if (Array.isArray(rawRecord)) {
+        const municipioIbge = normalizarMunicipioCode(rawRecord[0]);
+        const cnaeFiscal = normalizarDigitos(rawRecord[1], 7);
+        const cnaesSecundarios = parseSecondaryCnaeCodes(rawRecord[2] || '');
+        const basico = normalizarDigitos(cnpj, 14).slice(0, 8);
+        if (!basico) return null;
+        return {
+            basico,
+            municipioIbge,
+            cnaeFiscal: cnaeFiscal || cnaesSecundarios[0] || '',
+            cnaesSecundarios
+        };
+    }
+
+    const basico = normalizarDigitos(rawRecord.b || rawRecord.basico || cnpj.slice(0, 8), 8);
+    const municipioIbge = normalizarMunicipioCode(
+        rawRecord.m || rawRecord.municipio_ibge || rawRecord.municipioCodigoIbge || rawRecord.municipio_codigo_ibge
+    );
+    const cnaeFiscal = normalizarDigitos(rawRecord.p || rawRecord.cnaeFiscal || rawRecord.cnae_fiscal, 7);
+    const cnaesSecundarios = parseSecondaryCnaeCodes(
+        rawRecord.s || rawRecord.cnaesSecundarios || rawRecord.cnaes_secundarios || rawRecord.cnaes || []
+    );
+    if (!basico) return null;
+
+    return {
+        basico,
+        municipioIbge,
+        cnaeFiscal: cnaeFiscal || cnaesSecundarios[0] || '',
+        cnaesSecundarios
+    };
+}
+
+async function getCnpjManifest() {
+    if (state.cnpjManifest) return state.cnpjManifest;
+    const manifest = await fetchWithCache(CONFIG.CNPJ_MANIFEST_URL);
+    state.cnpjManifest = manifest && typeof manifest === 'object' ? manifest : {};
+    return state.cnpjManifest;
+}
+
+function isDedupManifest(manifest) {
+    return Number(manifest?.schemaVersion || 1) >= 2
+        && Array.isArray(manifest?.estabelecimentosShards)
+        && Array.isArray(manifest?.empresasShards);
+}
+
+async function consultarCnpjNaBaseDeduplicada(cnpj, manifest) {
+    const estabShardId = getCnpjShardId(cnpj);
+    const estabShardName = getManifestShardName(manifest, 'estabelecimentosShards', estabShardId, 'cnpj_estab_shard_');
+    const estabShard = await fetchCnpjShardData(estabShardName);
+    const rawEstab = findRawRecordInShard(estabShard, cnpj);
+    const estab = normalizeDeduplicatedEstabRecord(rawEstab, cnpj);
+    if (!estab) return null;
+
+    const empShardId = getEmpresaShardIdByBasico(estab.basico);
+    const empShardName = getManifestShardName(manifest, 'empresasShards', empShardId, 'cnpj_empresas_shard_');
+    const empShard = await fetchCnpjShardData(empShardName);
+    const razaoSocial = findRazaoSocialByBasico(empShard, estab.basico);
+    if (!razaoSocial) return null;
+
+    const municipioNome = state.municipiosIbgeCodeNameMap.get(estab.municipioIbge) || '';
+    return {
+        cnpj,
+        razao_social: razaoSocial,
+        nome_fantasia: '',
+        municipio: municipioNome,
+        uf: 'MG',
+        cnae_fiscal: estab.cnaeFiscal,
+        cnae_fiscal_descricao: '',
+        cnaes_secundarios: estab.cnaesSecundarios.map((codigo) => ({ codigo, descricao: '' }))
+    };
+}
+
+async function consultarCnpjNaBaseLegacy(cnpj) {
+    const shardId = getCnpjShardId(cnpj);
+    const shardData = await fetchCnpjShardData(`cnpj_mg_shard_${shardId}.json`);
+    const raw = findRawRecordInShard(shardData, cnpj);
+    if (!raw || typeof raw !== 'object') return null;
+
+    const razao = String(raw.razaoSocial || raw.razao_social || raw.razao || raw.nome_empresarial || '').trim();
+    const municipio = String(raw.municipio || raw.municipioNome || raw.municipio_nome || raw?.endereco?.municipio || '').trim();
+    const principal = normalizarDigitos(raw.cnaeFiscal || raw.cnae_fiscal || raw.cnaePrincipal || raw.cnae_principal, 7);
+    const secundarios = parseSecondaryCnaeCodes(raw.cnaesSecundarios || raw.cnaes_secundarios || raw.cnaes || []);
+    if (!razao) return null;
+
+    return {
+        cnpj,
+        razao_social: razao,
+        nome_fantasia: String(raw.nomeFantasia || raw.nome_fantasia || raw.fantasia || '').trim(),
+        municipio,
+        uf: 'MG',
+        cnae_fiscal: principal || secundarios[0] || '',
+        cnae_fiscal_descricao: '',
+        cnaes_secundarios: secundarios.map((codigo) => ({ codigo, descricao: '' }))
+    };
 }
 
 function escapeHtml(str) {
@@ -678,14 +926,19 @@ function setCnpjStatus(html, variant = 'muted') {
 
 async function consultarCnpj(cnpjDigits) {
     const cnpj = normalizarCnpj(cnpjDigits);
-    if (cnpj.length !== 14) throw new Error('CNPJ inválido. Informe 14 dígitos.');
+    if (!isCnpjValido(cnpj)) throw new Error('CNPJ inválido. Informe um CNPJ válido com 14 dígitos.');
 
-    const proxyUrl = `${CONFIG.CNPJ_CONSULTA_URL}?cnpj=${encodeURIComponent(cnpj)}`;
-    const resp = await fetch(proxyUrl, { headers: { Accept: 'application/json' } });
-    const data = await resp.json().catch(() => ({}));
-    if (!resp.ok) {
-        const msg = data?.message || data?.erro || `Falha na consulta do CNPJ (HTTP ${resp.status}).`;
-        throw new Error(msg);
+    const manifest = await getCnpjManifest();
+    let data = null;
+
+    if (isDedupManifest(manifest)) {
+        data = await consultarCnpjNaBaseDeduplicada(cnpj, manifest);
+    } else {
+        data = await consultarCnpjNaBaseLegacy(cnpj);
+    }
+
+    if (!data) {
+        throw new Error('CNPJ não encontrado na base interna de MG.');
     }
     return data;
 }
@@ -787,7 +1040,7 @@ function aplicarDadosCnpj(data) {
         const formatted = formatarCnaePorDigitos(c.codigo);
         if (!formatted || seen.has(formatted)) return;
         seen.add(formatted);
-        const obj = garantirCnaeNoCatalogo(formatted, c.descricao || '', 'minha_receita');
+        const obj = garantirCnaeNoCatalogo(formatted, c.descricao || '', 'cnpj_local');
         inserirOpcaoCnaeEmSelects(obj);
         codes.push(formatted);
     });
@@ -897,8 +1150,13 @@ async function initializeData() {
         state.dispensaProjetoCondicional = dispensaProjetoCondicionalData || {};
         state.municipiosIbge = municipiosIbgeData || {};
         state.municipiosIbgeNorm = {};
+        state.municipiosIbgeCodeNameMap = new Map();
         Object.entries(state.municipiosIbge).forEach(([nome, code]) => {
             state.municipiosIbgeNorm[normalizarMunicipio(nome)] = code;
+            const cleanCode = normalizarMunicipioCode(code);
+            if (cleanCode) {
+                state.municipiosIbgeCodeNameMap.set(cleanCode, nome);
+            }
         });
 
         state.roteiros = roteirosData || {};

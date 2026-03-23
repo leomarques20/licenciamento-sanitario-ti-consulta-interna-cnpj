@@ -9,7 +9,8 @@ export const CONFIG = {
   CNAE_KEYWORDS_URL: "dados/cnae_keywords.json",
   LEGISLACOES_URL: "dados/legislacoes.json",
   ROTEIROS_URL: "dados/roteiros.json",
-  CNPJ_CONSULTA_URL: "/api/cnpj",
+  CNPJ_MANIFEST_URL: "dados/cnpj/manifest.json",
+  CNPJ_DADOS_BASE_URL: "dados/cnpj",
   MUNICIPIOS_IBGE_URL: "dados/municipios_ibge.json",
   VISA_CONTATO_STATIC_URL: "dados/visa_contatos.json"
 };
