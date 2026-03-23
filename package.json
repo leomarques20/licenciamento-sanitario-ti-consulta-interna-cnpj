@@ -1,0 +1,16 @@
+{
+  "name": "licenciamento-sanitario-ti-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Entrega para hospedagem propria (frontend + consulta interna de CNPJ-MG)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build:cnpj-shards": "node scripts/shard-cnpj-mg.js",
+    "compact:estab-array": "node scripts/compact-estab-array.js",
+    "compress:cnpj-shards": "node scripts/compress-cnpj-shards.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

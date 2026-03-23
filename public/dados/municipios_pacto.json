@@ -1,0 +1,3414 @@
+[
+  {
+    "municipio": "Abadia dos Dourados",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Abaeté",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Abre Campo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Acaiaca",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Açucena",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Água Boa",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Água Comprida",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Aguanil",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Águas Formosas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Águas Vermelhas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Aimorés",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Aiuruoca",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Alagoa",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Albertina",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Além Paraíba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Alfenas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Alfredo Vasconcelos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Almenara",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Alpercata",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Alpinópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Alterosa",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Alto Caparaó",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Alto Jequitibá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Alto Rio Doce",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Alvarenga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Alvinópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Alvorada de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Amparo do Serra",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Andradas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Andrelândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Angelândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Antônio Carlos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Antônio Dias",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Antônio Prado de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Araçaí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Aracitaba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Araçuaí",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Araguari",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Arantina",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Araponga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Araporã",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Arapuá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Araújos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Araxá",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Arceburgo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Arcos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Areado",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Argirita",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Aricanduva",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Arinos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Astolfo Dutra",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ataléia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Augusto de Lima",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Baependi",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Baldim",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bambuí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bandeira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bandeira do Sul",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Barão de Cocais",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Barão de Monte Alto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Barbacena",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Barra Longa",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Barroso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bela Vista de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Belmiro Braga",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Belo Horizonte",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Belo Oriente",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Belo Vale",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Berilo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Berizal",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bertópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Betim",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Bias Fortes",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bicas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Biquinhas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Boa Esperança",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bocaina de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bocaiúva",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bom Despacho",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bom Jardim de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bom Jesus da Penha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bom Jesus do Amparo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bom Jesus do Galho",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bom Repouso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bom Sucesso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Bonfim",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bonfinópolis de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bonito de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Borda da Mata",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Botelhos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Botumirim",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Brás Pires",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Brasilândia de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Brasília de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Braúnas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Brazópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Brumadinho",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Bueno Brandão",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Buenópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Bugre",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Buritis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Buritizeiro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cabeceira Grande",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cabo Verde",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cachoeira da Prata",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cachoeira de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cachoeira de Pajeú",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cachoeira Dourada",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Caetanópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Caeté",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Caiana",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cajuri",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Caldas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Camacho",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Camanducaia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cambuí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cambuquira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Campanário",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Campanha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Campestre",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Campina Verde",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Campo Azul",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Campo Belo",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Campo do Meio",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Campo Florido",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Campos Altos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Campos Gerais",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cana Verde",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Canaã",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Canápolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Candeias",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cantagalo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Caparaó",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Capela Nova",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Capelinha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Capetinga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Capim Branco",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Capinópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Capitão Andrade",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Capitão Enéas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Capitólio",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Caputira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Caraí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Caranaíba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Carandaí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carangola",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Caratinga",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Carbonita",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Careaçu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carlos Chagas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Carmésia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Carmo da Cachoeira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carmo da Mata",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carmo de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Carmo do Cajuru",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carmo do Paranaíba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carmo do Rio Claro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carmópolis de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carneirinho",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Carrancas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Carvalhópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Carvalhos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Casa Grande",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cascalho Rico",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cássia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cataguases",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Catas Altas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Catas Altas da Noruega",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Catuji",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Catuti",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Caxambu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cedro do Abaeté",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Central de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Centralina",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Chácara",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Chalé",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Chapada do Norte",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Chapada Gaúcha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Chiador",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cipotânea",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Claraval",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Claro dos Poções",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cláudio",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Coimbra",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Coluna",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Comendador Gomes",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Comercinho",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Conceição da Aparecida",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Conceição da Barra de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Conceição das Alagoas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Conceição das Pedras",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Conceição de Ipanema",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Conceição do Mato Dentro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Conceição do Pará",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Conceição do Rio Verde",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Conceição dos Ouros",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cônego Marinho",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Confins",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Congonhal",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Congonhas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Congonhas do Norte",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Conquista",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Conselheiro Lafaiete",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Conselheiro Pena",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Consolação",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Contagem",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Coqueiral",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Coração de Jesus",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cordisburgo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cordislândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Corinto",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Coroaci",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Coromandel",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Coronel Fabriciano",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Coronel Murta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Coronel Pacheco",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Coronel Xavier Chaves",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Córrego Danta",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Córrego do Bom Jesus",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Córrego Fundo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Córrego Novo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Couto de Magalhães de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Crisólita",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cristais",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cristália",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cristiano Otoni",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cristina",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Crucilândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Cruzeiro da Fortaleza",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cruzília",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Cuparaque",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Curral de Dentro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Curvelo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Datas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Delfim Moreira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Delfinópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Delta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Descoberto",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Desterro de Entre Rios",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Desterro do Melo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Diamantina",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Diogo de Vasconcelos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Dionísio",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Divinésia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Divino",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Divino das Laranjeiras",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Divinolândia de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Divinópolis",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Divisa Alegre",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Divisa Nova",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Divisópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Dom Bosco",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Dom Cavati",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Dom Joaquim",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Dom Silvério",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Dom Viçoso",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Dona Euzébia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Dores de Campos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Dores de Guanhães",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Dores do Indaiá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Dores do Turvo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Doresópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Douradoquara",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Durandé",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Elói Mendes",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Engenheiro Caldas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Engenheiro Navarro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Entre Folhas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Entre Rios De Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ervália",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Esmeraldas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Espera Feliz",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Espinosa",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Espírito Santo do Dourado",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Estiva",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Estrela Dalva",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Estrela do Indaiá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Estrela do Sul",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Eugenópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ewbank da Câmara",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Extrema",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Fama",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Faria Lemos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Felício dos Santos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Felisburgo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Felixlândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Fernandes Tourinho",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ferros",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Fervedouro",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Florestal",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Formiga",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Formoso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Fortaleza de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Fortuna de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Francisco Badaró",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Francisco Dumont",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Francisco Sá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Franciscópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Frei gaspar",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Frei Inocêncio",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Frei Lagonegro",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Fronteira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Fronteira dos Vales",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Fruta de Leite",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Frutal",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Funilândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Galiléia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Gameleiras",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Glaucilândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Goiabeira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Goianá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Gonçalves",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Gonzaga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Gouveia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Governador Valadares",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Grão Mogol",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Grupiara",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guanhães",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guapé",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guaraciaba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Guaraciama",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guaranésia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Guarani",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Guarará",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guarda-Mor",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guaxupé",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guidoval",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Guimarânia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Guiricema",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Gurinhatã",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Heliodora",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Iapu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ibertioga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ibiá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ibiaí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ibiracatu",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ibiraci",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ibirité",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Ibitiúra de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ibituruna",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Icaraí de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Igarapé",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Igaratinga",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Iguatama",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ijaci",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ilicínea",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Imbé de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Inconfidentes",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Indaiabira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "indianópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ingaí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Inhapim",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Inhaúma",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Inimutaba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ipaba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ipanema",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ipatinga",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Ipiaçu",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ipuiúna",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Iraí de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itabira",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Itabirinha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itabirito",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itacambira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itacarambi",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itaguara",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itaipé",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itajubá",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Itamarandiba",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Itamarati de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itambacuri",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itambé do Mato Dentro",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itamogi",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itamonte",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itanhandu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itanhomi",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itaobim",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itapagipe",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itapecerica",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itapeva",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itatiaiuçu",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itaú de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itaúna",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Itaverava",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itinga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Itueta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ituiutaba",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Itumirim",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Iturama",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Itutinga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Jaboticatubas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jacinto",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jacuí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Jacutinga",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jaguaraçu",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Jaíba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jampruca",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Janaúba",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Januária",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Japaraíba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Japonvar",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jeceaba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jenipapo de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jequeri",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Jequitaí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jequitibá",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Jequitinhonha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Jesuânia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Joaíma",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Joanésia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "João Monlevade",
+    "pacto": "B"
+  },
+  {
+    "municipio": "João Pinheiro",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Joaquim Felício",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Jordânia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "José Gonçalves de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "José Raydan",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Josenópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Juatuba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Juiz de Fora",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Juramento",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Juruaia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Juvenília",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ladainha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Lagamar",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lagoa da Prata",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lagoa dos Patos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lagoa Dourada",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lagoa Formosa",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lagoa Grande",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lagoa Santa",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Lajinha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lambari",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lamim",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Laranjal",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lassance",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Lavras",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Leandro Ferreira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Leme do Prado",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Leopoldina",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Liberdade",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Lima Duarte",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Limeira do Oeste",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Lontra",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Luisburgo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Luislândia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Luminárias",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Luz",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Machacalis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Machado",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Madre de Deus de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Malacacheta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Mamonas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Manga",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Manhuaçu",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Manhumirim",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Mantena",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Mar de Espanha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Maravilhas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Maria da Fé",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Mariana",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Marilac",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Mário Campos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Maripá de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Marliéria",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Marmelópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Martinho Campos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Martins Soares",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Mata Verde",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Materlândia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Mateus Leme",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Mathias Lobato",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Matias Barbosa",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Matias Cardoso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Matipó",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Mato Verde",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Matozinhos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Matutina",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Medeiros",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Medina",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Mendes Pimentel",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Mercês",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Mesquita",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Minas Novas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Minduri",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Mirabela",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Miradouro",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Miraí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Miravânia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Moeda",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Moema",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Monjolos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Monsenhor Paulo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Montalvânia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Monte Alegre de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Monte Azul",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Monte Belo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Monte Carmelo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Monte Formoso",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Monte Santo de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Monte Sião",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Montes Claros",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Montezuma",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Morada Nova de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Morro da Garça",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Morro do Pilar",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Munhoz",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Muriaé",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Mutum",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Muzambinho",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Nacip Raydan",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Nanuque",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Naque",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Natalândia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Natércia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Nazareno",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Nepomuceno",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ninheira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Nova Belém",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Nova Era",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Nova Lima",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Nova módica",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Nova Ponte",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Nova Porteirinha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Nova Resende",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Nova Serrana",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Nova União",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Novo Cruzeiro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Novo Oriente de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Novorizonte",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Olaria",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Olhos D'Água",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Olímpio Noronha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Oliveira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Oliveira Fortes",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Onça de Pitangui",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Oratórios",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Orizânia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ouro Branco",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Ouro Fino",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Ouro Preto",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Ouro Verde de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Padre Carvalho",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Padre Paraíso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pai Pedro",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Paineiras",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pains",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Paiva",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Palma",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Palmópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Papagaios",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pará de Minas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Paracatu",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Paraguaçu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Paraisópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Paraopeba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Passa Quatro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Passa Tempo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Passa Vinte",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Passabém",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Passos",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Patis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Patos de Minas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Patrocínio",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Patrocínio do Muriaé",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Paula Cândido",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Paulistas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pavão",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Peçanha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pedra Azul",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pedra Bonita",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pedra do Anta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pedra do Indaiá",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pedra Dourada",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pedralva",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pedras de Maria da Cruz",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pedrinópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pedro Leopoldo",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Pedro Teixeira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pequeri",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pequi",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Perdigão",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Perdizes",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Perdões",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Periquito",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pescador",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Piau",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Piedade de Caratinga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Piedade de Ponte Nova",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Piedade do Rio Grande",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Piedade dos Gerais",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pimenta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pingo D'Água",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pintópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Piracema",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pirajuba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Piranga",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Piranguçu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Piranguinho",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pirapetinga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pirapora",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Piraúba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pitangui",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Piumhi",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Planura",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Poço Fundo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Poços de Caldas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Pocrane",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pompéu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ponte Nova",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ponto Chique",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ponto dos Volantes",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Porteirinha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Porto Firme",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Poté",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pouso Alegre",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Pouso Alto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Prados",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Prata",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Pratápolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Pratinha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Presidente Bernardes",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Presidente Juscelino",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Presidente Kubitschek",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Presidente Olegário",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Prudente de Morais",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Quartel Geral",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Queluzito",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Raposos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Raul Soares",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Recreio",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Reduto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Resende Costa",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Resplendor",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ressaquinha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Riachinho",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Riacho dos Machados",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ribeirão das Neves",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Ribeirão Vermelho",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio Acima",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio Casca",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio do Prado",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio Doce",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio Espera",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Rio Manso",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio Novo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio paranaíba",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Rio Pardo de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Rio Piracicaba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio Pomba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rio Preto",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Rio Vermelho",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ritápolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Rochedo de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rodeiro",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Romaria",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rosário da Limeira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rubelita",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Rubim",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Sabará",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Sabinópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Sacramento",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Salinas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Salto da Divisa",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Bárbara",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santa Bárbara do Leste",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Bárbara do Monte Verde",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Bárbara do Tugúrio",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Cruz de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santa Cruz de Salinas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Cruz do Escalvado",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Efigênia de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Fé de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santa Helena de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Juliana",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Luzia",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Santa Margarida",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Maria de Itabira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Maria do Salto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Maria do Suaçuí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Rita de Caldas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santa Rita de Ibitipoca",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Rita de Jacutinga",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santa Rita de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santa Rita do Itueto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santa Rita do Sapucaí",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Santa Rosa da Serra",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santa Vitória",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santana da Vargem",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santana de Cataguases",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santana de Pirapama",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santana do Deserto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santana do Garambéu",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santana do Jacaré",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santana do Manhuaçu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santana do Paraíso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santana do Riacho",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santana dos Montes",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santo Antônio do Amparo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santo Antônio do Aventureiro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santo Antônio do Grama",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santo Antônio do Itambé",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santo Antônio do Jacinto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santo Antônio do Monte",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santo Antônio do Retiro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Santo Antônio do Rio Abaixo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santo Hipólito",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Santos Dumont",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Bento Abade",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Brás do Suaçuí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Domingos das Dores",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Domingos do Prata",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Félix de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Francisco",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Francisco de Paula",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Francisco de Sales",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Francisco do Glória",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Geraldo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Geraldo da Piedade",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Geraldo do Baixio",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Gonçalo do Abaeté",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Gonçalo do Pará",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Gonçalo do Rio Abaixo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Gonçalo do Rio Preto",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Gonçalo do Sapucaí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Gotardo",
+    "pacto": "C"
+  },
+  {
+    "municipio": "São João Batista do glória",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João da Lagoa",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João da Mata",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João da Ponte",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João das Missões",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São João Del Rei",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João do Manhuaçu",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João do Manteninha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São João do Oriente",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São João do Pacuí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João do Paraíso",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São João Evangelista",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São João Nepomuceno",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Joaquim de Bicas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São José da Barra",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São José da Lapa",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São José da Safira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São José da Varginha",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São José do Alegre",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São José do Divino",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São José do Goiabal",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São José do Jacuri",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São José do Mantimento",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Lourenço",
+    "pacto": "C"
+  },
+  {
+    "municipio": "São Miguel do Anta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Pedro da União",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Pedro do Suaçuí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Pedro dos Ferros",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Romão",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Roque de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Sebastião da Bela Vista",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Sebastião da Vargem Alegre",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Sebastião do Anta",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Sebastião do Maranhão",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Sebastião do Oeste",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Sebastião do Paraíso",
+    "pacto": "C"
+  },
+  {
+    "municipio": "São Sebastião do Rio Preto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Sebastião do Rio Verde",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Tiago",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Tomás de Aquino",
+    "pacto": "A"
+  },
+  {
+    "municipio": "São Tomé das Letras",
+    "pacto": "B"
+  },
+  {
+    "municipio": "São Vicente de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Sapucaí-Mirim",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Sardoá",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Sarzedo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Sem-Peixe",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Senador Amaral",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Senador Cortes",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Senador Firmino",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Senador José Bento",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Senador Modestino Gonçalves",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Senhora de Oliveira",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Senhora do Porto",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Senhora dos Remédios",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Sericita",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Seritinga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Serra Azul de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Serra da Saudade",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Serra do Salitre",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Serra dos Aimorés",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Serrania",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Serranópolis de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Serranos",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Serro",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Sete Lagoas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Setubinha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Silveirânia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Silvianópolis",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Simão Pereira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Simonésia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Sobrália",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Soledade de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Tabuleiro",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Taiobeiras",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Taparuba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Tapira",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Tapiraí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Taquaraçu de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Tarumirim",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Teixeiras",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Teófilo Otoni",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Timóteo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Tiradentes",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Tiros",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Tocantins",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Tocos do Moji",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Toledo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Tombos",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Três Corações",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Três Marias",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Três Pontas",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Tumiritinga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Tupaciguara",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Turmalina",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Turvolândia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Ubá",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Ubaí",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Ubaporanga",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Uberaba",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Uberlândia",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Umburatiba",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Unaí",
+    "pacto": "B"
+  },
+  {
+    "municipio": "União de Minas",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Uruana de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Urucânia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Urucuia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Vargem Alegre",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Vargem Bonita",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Vargem Grande do Rio Pardo",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Varginha",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Varjão de Minas",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Várzea da Palma",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Varzelândia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Vazante",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Verdelândia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Veredinha",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Veríssimo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Vermelho Novo",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Vespasiano",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Viçosa",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Vieiras",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Virgem da Lapa",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Virgínia",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Virginópolis",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Virgolândia",
+    "pacto": "B"
+  },
+  {
+    "municipio": "Visconde do Rio Branco",
+    "pacto": "C"
+  },
+  {
+    "municipio": "Volta Grande",
+    "pacto": "A"
+  },
+  {
+    "municipio": "Wenceslau Braz",
+    "pacto": "B"
+  }
+]

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Licenciamento Sanitário</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet">
+<link href="css/styles.css" rel="stylesheet">
+<script src="js/safe-storage.js"></script>
+</head>
+<body>
+<header>
+<nav class="navbar navbar-expand-lg container navbar-light">
+<a class="navbar-brand" href="#">
+<div class="logo-container">
+<img alt="Logo VISA Digital" src="logo/logo.svg">
+</div>
+</a>
+<button aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegação" class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+<ul class="navbar-nav align-items-center">
+<li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+<li class="nav-item"><a class="nav-link" href="#consulta">Consulta</a></li>
+<li class="nav-item"><a class="nav-link" href="#orientacoes">Orientações</a></li>
+<li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+<li class="nav-item">
+<a aria-label="Alternar Modo Escuro" class="nav-link dark-mode-toggle" href="javascript:void(0);" onclick="toggleDarkMode()">
+<i class="fas fa-moon" id="darkModeIcon"></i>
+</a>
+</li>
+</ul>
+</div>
+</nav>
+</header>
+<section class="hero" id="inicio">
+<div class="hero-content">
+<img alt="VISA Digital" class="mb-4 hero-img" src="https://visadigital.saude.mg.gov.br/assets/images/tela-inicial.png">
+<h1 data-section-id="hero-titulo">Licenciamento Sanitário</h1>
+<p class="lead" data-section-id="hero-subtitulo">Consulte o risco sanitário do seu estabelecimento e orientações sobre a regularização na Vigilância Sanitária.</p>
+</div>
+</section>
+
+<main class="container content-section">
+
+<section class="mt-5" id="consulta">
+<h2 class="text-center" data-section-id="consulta-titulo">Consulta de Risco e Orientações</h2>
+<div class="col-md-10 mx-auto">
+<blockquote class="mb-5" data-section-id="importante-texto"><p class="mb-0"><strong>Importante:</strong> Esta é uma ferramenta de consulta e não tem validade legal para a
+            determinação do nível de risco do seu estabelecimento. As informações aqui geradas são de caráter
+            orientativo e não substituem a análise oficial da Vigilância Sanitária. Em caso de dúvidas, procure sempre a
+            Vigilância Sanitária do município onde seu estabelecimento está localizado. Os dados inseridos no formulário
+            e o resultado da consulta não são armazenados pelo sistema.</p></blockquote>
+</div>
+<div class="form-section" id="step1">
+<form id="riskForm" novalidate="">
+<div class="alert alert-danger mb-3 hidden-initially" id="error-message"></div>
+<div class="mb-4">
+<h5 class="d-inline-block mb-1" data-section-id="form-cnae-titulo">🏦 Atividades Econômicas (CNAE)</h5>
+<p class="text-muted mb-3" data-section-id="form-cnae-instrucao">Selecione todas as atividades econômicas desenvolvidas no estabelecimento. Se necessário, utilize o botão "Adicionar Atividade" quanto o estabelecimento possuir atividades secundárias.</p>
+<div class="row g-3 align-items-end">
+<div class="col-md-4">
+<label class="form-label" for="cnpj">🧾 CNPJ (opcional):</label>
+<input aria-label="CNPJ opcional" autocomplete="off" class="form-control" id="cnpj" inputmode="numeric" placeholder="00.000.000/0000-00" type="text">
+</div>
+<div class="col-md-5">
+<label class="form-label" for="estabelecimentoNome">🏬 Estabelecimento:</label>
+<input aria-label="Nome do estabelecimento" class="form-control" id="estabelecimentoNome" placeholder="Será preenchido pela consulta do CNPJ" readonly type="text">
+</div>
+<div class="col-md-3 d-flex align-items-end gap-2">
+<button aria-label="Buscar CNAEs" class="btn btn-outline-primary flex-grow-1" id="btnBuscarCnpj" onclick="buscarDadosCNPJ()" type="button">
+<span aria-hidden="true" class="spinner-border spinner-border-sm me-2 d-none" id="cnpjSpinner" role="status"></span>
+        Buscar
+      </button>
+<button aria-label="Limpar formulário" class="btn btn-outline-secondary" onclick="limparBusca()" title="Limpar formulário" type="button">
+<i class="fas fa-eraser"></i>
+</button>
+</div>
+</div>
+<div aria-live="polite" class="mt-2 small text-muted" id="cnpjStatus"></div>
+</div><div class="mb-4">
+<h5 class="d-inline-block mb-1" data-section-id="form-atividades-titulo">🏦 Atividades Econômicas (CNAE)</h5>
+<i class="fas fa-question-circle cnae-hint-icon ms-1" data-bs-placement="right" data-bs-toggle="tooltip" title="CNAE é a Classificação Nacional de Atividades Econômicas, um código que identifica a(s) atividade(s) exercida(s) por uma empresa."></i>
+<p class="text-muted mb-3" data-section-id="form-atividades-instrucao">
+    Selecione todas as atividades econômicas desenvolvidas no estabelecimento. Se necessário, utilize o botão
+    “Adicionar Atividade” para incluir atividades secundárias.
+  </p>
+<div id="cnaesContainer"></div>
+<button aria-label="Adicionar CNAE" class="btn btn-secondary mt-2" onclick="adicionarCNAE()" type="button">
+<i class="fas fa-plus me-2"></i>Adicionar Atividade
+  </button>
+</div>
+
+<div class="row g-3 mb-4">
+<div class="col-md-12">
+<label class="form-label" data-section-id="form-municipio-label" for="municipio">🗺️ Município onde está localizado o estabelecimento:</label>
+<select aria-label="Selecione o município" class="form-select" id="municipio" required="">
+<option value="">-- Selecione --</option>
+</select>
+</div>
+</div>
+<div class="d-flex justify-content-end">
+<button aria-label="Consultar" class="btn btn-primary btn-lg" onclick="calcularResultado()" type="button">
+              Consultar <i class="fas fa-arrow-right ms-2"></i>
+</button>
+</div>
+</form>
+</div>
+<div class="form-section hidden" id="step2">
+<h3 class="mb-4 text-center">Resultado da Consulta</h3>
+<div id="result"></div>
+
+<div class="d-flex justify-content-between mt-4 flex-wrap gap-2">
+<button aria-label="Editar Dados" class="btn btn-outline-secondary" onclick="voltarPasso(1)">
+<i class="fas fa-edit me-2"></i>Editar Dados
+          </button>
+<div>
+<button aria-label="Nova Consulta" class="btn btn-primary me-2" onclick="reiniciarFluxo()">
+<i class="fas fa-redo me-2"></i>Nova Consulta
+            </button>
+<button aria-label="Exportar PDF" class="btn btn-info text-white" onclick="exportPDF()">
+<i class="fas fa-file-pdf me-2"></i>Exportar PDF
+            </button>
+</div>
+</div>
+</div>
+</section><section id="orientacoes">
+<h2 class="text-center" data-section-id="orientacoes-titulo">Orientações para o Licenciamento</h2>
+<div class="row">
+<div class="col-md-10 mx-auto text-center" data-section-id="orientacao-geral" id="orientacao-geral-content"><h3>O que é o Licenciamento Sanitário?</h3>
+          <p>Licenciamento sanitário é o procedimento administrativo que autoriza o funcionamento de estabelecimentos
+            que exercem atividades econômicas que possam impactar a saúde pública. A obtenção do
+            <strong>Alvará Sanitário</strong> atesta que o empreendimento atende às normas de higiene, segurança e
+            proteção sanitária. Em Minas Gerais, o processo está regulamentado pela <a href="https://portal-antigo.saude.mg.gov.br/images/documentos/RESOLU%C3%87%C3%83O%20CIB%20-%2010.601.pdf" target="_blank" rel="noopener"><b>Resolução SES/MG nº 10.601/2025</b></a> e é realizado de forma digital por meio do
+            sistema <strong>VISA Digital</strong>.
+          </p>
+        </div>
+</div>
+<div class="divider"></div>
+<h3 class="text-center mb-5" data-section-id="processo-titulo">Como funciona o processo de licenciamento sanitário?</h3>
+<div class="row g-4 justify-content-center">
+<div class="col-md-4 d-flex">
+<div class="process-step" data-section-id="processo-1" id="processo-1"><span class="icon"><i class="fas fa-search"></i></span>
+            <h4>1. Consulte o Risco e reúna informações</h4>
+            <p>Utilize a ferramenta de consulta de risco acima para identificar a classificação da sua atividade
+              (<em>Não sujeito</em>, Nível de Risco I, II ou III), verificar qual órgão de vigilância sanitária é
+              responsável (Município ou Estado) e saber se será exigida a aprovação prévia do projeto arquitetônico. Nesta etapa, reúna os
+              documentos básicos da empresa (CNPJ ou CPF, razão social, endereço) e a lista completa das atividades econômicas exercidas (CNAE), garantindo que todas as atividades estejam devidamente informadas. Importante informar atividades de suporte a atividade principal que, se realizada diretamente pela empresa, podem necessitar de licenciamento sanitário, tais como creches, serviços de alimentação com produção local de alimentos, ambulatórios.</p></div>
+</div>
+<div class="col-md-4 d-flex">
+<div class="process-step" data-section-id="processo-2" id="processo-2"><span class="icon"><i class="fas fa-drafting-compass"></i></span>
+            <h4>2. Adeque o Estabelecimento</h4>
+            <p>A adequação da estrutura física, dos fluxos de trabalho e dos procedimentos é fundamental para o cumprimento da legislação sanitária.
+</p><p>Para as atividades classificadas como Nível de Risco III (Alto Risco), antes do início de sua operação (antes de qualquer obra ou reforma), é obrigatória a elaboração e aprovação prévia do Projeto Arquitetônico pela Vigilância Sanitária competente, ressalvadas as atividades contempladas no Anexo III da <a href="https://portal-antigo.saude.mg.gov.br/index.php?option=com_gmg&amp;controller=document&amp;id=27891-resolucao-ses-mg-n-10-601-de-21-de-outubro-de-2025&amp;task=download" target="_blank" rel="noopener">Resolução SES/MG nº 10.601/2025</a>.
+</p><p>Para atividades de Nível de Risco II (Médio Risco), não há exigência de aprovação de projeto arquitetônico, mas deverão ser respeitados os parâmetros físicos e ambientais exigidos pela legislação vigente, inclusive de acessibilidade.
+</p><p>Já as atividades classificadas como Não Sujeitas ou Nível de Risco I, não exigem aprovação de projeto arquitetônico, mas devem observar as normas sanitárias aplicáveis.</p>
+          </div>
+</div>
+<div class="col-md-4 d-flex">
+<div class="process-step" data-section-id="processo-3" id="processo-3"><span class="icon"><i class="fas fa-file-signature"></i></span>
+            <h4>3. Solicite o Alvará</h4>
+            <p>Os estabelecimentos sujeitos ao controle sanitário devem estar devidamente regularizados, portanto, antes de iniciar as operações, protocole o pedido de licenciamento sanitário junto à Vigilância Sanitária
+              do município ou do Estado, conforme indicado na consulta disponível neste site. </p><p>Para atividades de Nível de Risco II (Médio Risco), o
+              licenciamento é <strong>simplificado</strong>: o responsável legal presta declarações de conformidade e o
+              alvará é emitido sem inspeção prévia. </p><p>Para atividades de Nível de Risco III (Alto Risco), é necessária a aprovação prévia do projeto arquitetônico, análise documental e inspeção
+              sanitária.</p><p>O alvará sanitário pode ter validade de até três anos;
+              solicite a renovação antes do vencimento. A autoridade sanitária tem até 45 dias úteis para analisar o
+              pedido e, caso não haja manifestação, a aprovação poderá ser considerada tácita, o que não dispensa o
+              cumprimento das normas.</p></div>
+</div>
+</div>
+<div class="divider"></div>
+<h3 class="text-center mb-4" data-section-id="niveis-risco-titulo">Entenda os Níveis de Risco</h3>
+<div class="accordion" id="accordionServicos">
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#collapseNaoSujeito" data-bs-toggle="collapse" type="button">
+<span class="me-auto" data-section-id="nivel-nao-sujeito-titulo">Não sujeito (Atividades não sujeitas ao controle sanitário)</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionServicos" id="collapseNaoSujeito">
+<div class="accordion-body" data-section-id="nivel-nao-sujeito">Atividades econômicas que <strong>não estão sujeitas ao controle sanitário</strong>. Nesses
+              casos é importante verificar em outros órgãos reguladores a necessidade de autorização ou licenças para funcionamento.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#collapseRiscoI" data-bs-toggle="collapse" type="button">
+<span class="me-auto" data-section-id="nivel-1-titulo">Nível de Risco I (Baixo Risco – Dispensa de
+                alvará)</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionServicos" id="collapseRiscoI">
+<div class="accordion-body" data-section-id="nivel-1">As atividades econômicas de B<strong>aixo Risco</strong> dispensadas de licenciamento sanitário, conforme <a href="https://portal-antigo.saude.mg.gov.br/index.php?option=com_gmg&amp;controller=document&amp;id=27891-resolucao-ses-mg-n-10-601-de-21-de-outubro-de-2025&amp;task=download" target="_blank" rel="noopener">Resolução SES/MG nº 10.601/2025</a>. As empresas, estabelecimentos e prestadores de serviços podem iniciar suas atividades sem análise ou inspeção prévia e sem emissão de alvará sanitário. A dispensa não isenta o cumprimento das normas
+              sanitárias e o estabelecimento estará sujeito à fiscalização após o início do funcionamento.<div>
+                                        </div></div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#collapseRiscoII" data-bs-toggle="collapse" type="button">
+<span class="me-auto" data-section-id="nivel-2-titulo">Nível de Risco II (Médio Risco – Licenciamento
+                Simplificado)</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionServicos" id="collapseRiscoII">
+<div class="accordion-body" data-section-id="nivel-2">As atividades de <b>Médio Risco </b>são<b> </b>licenciadas de forma <b>simplificada</b>. O responsável legal fornece as informações e declarações de conformidade, e o alvará é emitido sem inspeção prévia. Não há exigência de aprovação de projeto arquitetônico, contudo, o estabelecimento deve atender aos parâmetros físicos, ambientais e de
+              acessibilidade. A fiscalização poderá ocorrer a qualquer momento para verificar o cumprimento das normas.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#collapseRiscoIII" data-bs-toggle="collapse" type="button">
+<span class="me-auto" data-section-id="nivel-3-titulo">Nível de Risco III (Alto Risco – Licenciamento
+                Completo)</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionServicos" id="collapseRiscoIII">
+<div class="accordion-body" data-section-id="nivel-3">Atividades de alto risco exigem controle mais rigoroso. O licenciamento depende de análise documental e de inspeção sanitária prévia para a obtenção do alvará sanitário. Em regra, é necessária a apresentação e aprovação de um Projeto Arquitetônico antes de iniciar obras ou adequações do imóvel, exceto para os CNAEs dispensados no Anexo III da <a href="https://portal-antigo.saude.mg.gov.br/index.php?option=com_gmg&amp;controller=document&amp;id=27891-resolucao-ses-mg-n-10-601-de-21-de-outubro-de-2025&amp;task=download" target="_blank" rel="noopener">Resolução SES/MG nº 10.601/2025</a>.
+<div>Para os fabricantes, importadores, distribuidores e transportadores de Medicamentos, Insumos Farmacêuticos, Gases Medicinais (inclusive envasadores), Produtos para Saúde (Dispositivos Médicos), Cosméticos, Perfumes, Produtos de Higiene e Saneantes, assim como Farmácias, Drogarias e Comércio Varejista de Produtos para Saúde de uso profissional, também é exigida a Autorização de Funcionamento da ANVISA.</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="mt-5" id="faq">
+<h2 class="text-center" data-section-id="faq-titulo">Perguntas Frequentes</h2>
+<div class="accordion" id="accordionFAQ">
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq1" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-1-pergunta">Quem precisa de licenciamento sanitário?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq1">
+<div class="accordion-body" data-section-id="faq-1">O licenciamento sanitário é obrigatório para estabelecimentos que exerçam atividades econômicas com
+              potencial risco à saúde ou ao meio ambiente, como comércio de alimentos, serviços de saúde, estética e
+              beleza, transporte de cargas especiais, entre outros. Atividades classificadas como
+              <em>Não sujeito</em> ou de Nível de risco I dispensam o alvará sanitário, mas precisam observar todas as
+              normas sanitárias. A classificação de risco depende do(s) CNAE(s) do empreendimento.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq2" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-2-pergunta">Quais documentos devo apresentar para solicitar o alvará
+                sanitário?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq2">
+<div class="accordion-body" data-section-id="faq-2">Os documentos variam conforme a atividade e o município, mas normalmente incluem: identificação da empresa
+              (CNPJ ou CPF), endereço e dados do estabelecimento, contrato social ou documento constitutivo, relação
+              completa dos CNAEs exercidos, croqui ou planta do imóvel e, para atividades de Nível III, o
+              <strong>Projeto Arquitetônico</strong> assinado por profissional habilitado com ART/RRT. Consulte a
+              Vigilância Sanitária do seu município ou o sistema VISA Digital para verificar a lista específica
+              para o seu caso.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq3" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-3-pergunta">Como funciona a classificação de risco sanitário?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq3">
+<div class="accordion-body" data-section-id="faq-3">O nível de risco é determinado com base no código CNAE e, quando necessário, em perguntas complementares
+              sobre a forma de execução da atividade. Atividades classificadas como <em>Não sujeito</em> estão
+              dispensadas de licenciamento sanitário. No Nível de risco I, as atividades de baixo risco são dispensadas de
+              alvará sanitário. No Nível de risco II, atividades de médio risco são licenciadas de forma simplificada, sem
+              inspeção prévia. No Nível de risco III, atividades de alto risco necessitam de análise documental, inspeção
+              sanitária e, em regra, aprovação de projeto arquitetônico. Utilize a consulta nesta página para
+              identificar o risco do seu estabelecimento.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq4" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-4-pergunta">Preciso de projeto arquitetônico?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq4">
+<div class="accordion-body" data-section-id="faq-4">Para atividades de Nível de risco III, a aprovação de um <strong>Projeto Arquitetônico</strong> pela
+              Vigilância Sanitária é, em regra, obrigatória. O projeto deve ser elaborado e assinado por arquiteto ou
+              engenheiro devidamente habilitado, com a respectiva Anotação/Registro de Responsabilidade Técnica
+              (ART/RRT). Algumas atividades de Nível de Risco III estão dispensadas dessa exigência conforme o
+              Anexo III da <a href="https://portal-antigo.saude.mg.gov.br/index.php?option=com_gmg&amp;controller=document&amp;id=27891-resolucao-ses-mg-n-10-601-de-21-de-outubro-de-2025&amp;task=download" target="_blank" rel="noopener">Resolução SES/MG nº 10.601/2025</a>. Atividades de Nível de risco II, Nível I ou
+              Não sujeito não necessitam de aprovação projeto arquitetônico.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq5" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-5-pergunta">Qual é a validade do alvará sanitário e como faço a
+                renovação?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq5">
+<div class="accordion-body" data-section-id="faq-5">Conforme a <a href="https://portal-antigo.saude.mg.gov.br/index.php?option=com_gmg&amp;controller=document&amp;id=27891-resolucao-ses-mg-n-10-601-de-21-de-outubro-de-2025&amp;task=download" target="_blank" rel="noopener">Resolução SES/MG nº 10.601/2025</a>, o Alvará Sanitário pode ter validade de até três anos, de acordo
+              com o risco e a atividade. É necessário solicitar a renovação antes do vencimento, atualizando a
+              documentação e, quando aplicável, apresentando laudos ou relatórios que comprovem o cumprimento das
+              exigências. A Vigilância Sanitária deve analisar o pedido em até 45 dias úteis; se não houver
+              manifestação nesse prazo, poderá ocorrer aprovação tácita, sem dispensar o cumprimento das normas.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq6" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-6-pergunta">Posso começar a funcionar enquanto aguardo a liberação do
+                alvará?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq6">
+<div class="accordion-body" data-section-id="faq-6">Para atividades de Nível II e Nível III, é proibido iniciar ou continuar as operações sem o Alvará Sanitário. O estabelecimento deve protocolar o pedido antes de iniciar as atividades e aguardar a
+              emissão do documento. A legislação prevê aprovação tácita apenas se a autoridade não se manifestar dentro
+              do prazo legal, mas isso não dispensa o cumprimento de todas as exigências. Para atividades de
+              Nível I ou Não sujeito, não é exigido Alvará, mas as normas sanitárias devem ser seguidas.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq7" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-7-pergunta">Sou MEI (Microempreendedor Individual). Preciso de alvará
+                sanitário?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq7">
+<div class="accordion-body" data-section-id="faq-7">A condição de MEI por si só não dispensa o licenciamento sanitário. O que determina a necessidade de Alvará é o CNAE da atividade exercida. Muitas atividades permitidas ao MEI são classificadas como
+              Nível de Risco I ou Não sujeito e, portanto, não exigem Alvará; outras podem se enquadrar nos
+              Níveis de Risco II ou III. Utilize a consulta nesta página para verificar o risco do seu CNAE e siga as
+              orientações da Vigilância Sanitária competente.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq8" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-8-pergunta">Quem é responsável pela fiscalização: município ou estado?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq8">
+<div class="accordion-body" data-section-id="faq-8">A competência fiscalizatória é definida pela legislação sanitária e pelo Pacto de Gestão do
+              Sistema Único de Saúde. Em geral, atividades de alta complexidade ou de abrangência regional
+              (Elenco C) são fiscalizadas pelo Estado; atividades de baixa e média complexidade (Elencos A
+              e B) podem ser fiscalizadas pelo município, desde que habilitado. A ferramenta de consulta considera
+              esses critérios e informa qual órgão (municipal ou estadual) é responsável pelo seu estabelecimento.</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#faq9" data-bs-toggle="collapse" type="button">
+<span data-section-id="faq-9-pergunta">Como funciona a renovação do alvará sanitário?</span>
+<span class="arrow-icon"><i class="fas fa-chevron-down"></i></span>
+</button>
+</h2>
+<div class="accordion-collapse collapse" data-bs-parent="#accordionFAQ" id="faq9">
+<div class="accordion-body" data-section-id="faq-9">A renovação do alvará sanitário deve ser solicitada antes do vencimento, seguindo os mesmos
+              procedimentos da solicitação inicial. É importante manter todos os documentos atualizados e
+              verificar se houve alterações nas atividades ou no estabelecimento desde a última renovação.</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div aria-hidden="true" aria-labelledby="cnaeDetailsModalLabel" class="modal fade" id="cnaeDetailsModal" tabindex="-1">
+<div class="modal-dialog modal-lg modal-dialog-centered">
+<div class="modal-content">
+<div class="modal-header">
+<h5 class="modal-title" id="cnaeDetailsModalLabel">Detalhes do CNAE</h5>
+<button aria-label="Fechar" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body" id="cnaeDetailsModalBody">
+</div>
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal" type="button">Fechar</button>
+</div>
+</div>
+</div>
+</div>
+<footer>
+<div class="container d-flex flex-wrap justify-content-between align-items-center">
+<div class="d-flex align-items-center mb-3 mb-lg-0">
+<img alt="SUS + Governo de Minas" class="footer-logo footer-logo-img" src="logo/logogovernosus.png">
+</div>
+<div class="text-center mb-3 mb-lg-0">
+        Cidade Administrativa de Minas Gerais – Edifício Minas, 13º Andar<br>
+        Rodovia Papa João Paulo II, 4.143, Serra Verde - Belo Horizonte/MG<br>
+        CEP 31.630-900
+      </div>
+<div class="d-flex flex-column align-items-center info-text">
+<div class="mb-2 text-center">
+<strong>INFORMAÇÕES</strong><br>
+<a class="text-decoration-underline" href="#">Termos de Uso</a><br>
+<a class="text-decoration-underline" href="#">Política de Privacidade</a>
+</div>
+<div>
+<a aria-label="Facebook" class="me-3" href="#"><i class="fab fa-facebook"></i></a>
+<a aria-label="Instagram" href="#"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="js/config.js" type="module"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+<script src="js/app.js" type="module"></script>
+</body>
+</html>

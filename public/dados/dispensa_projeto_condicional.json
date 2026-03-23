@@ -1,0 +1,106 @@
+{
+  "4930-2/01": {
+    "question": "A atividade é realizada apenas com transporte de material biológico, sem armazenamento, ou somente transporte de alimentos?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": true
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": false
+      }
+    ]
+  },
+  "4930-2/02": {
+    "question": "A atividade é realizada apenas com transporte de material biológico, sem armazenamento, ou somente transporte de alimentos?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": true
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": false
+      }
+    ]
+  },
+  "4930-2/03": {
+    "question": "A atividade é realizada apenas com transporte de material biológico, sem armazenamento, ou somente transporte de alimentos?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": true
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": false
+      }
+    ]
+  },
+  "5211-7/01": {
+    "question": "O armazenamento é apenas de alimentos?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": true
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": false
+      }
+    ]
+  },
+  "5211-7/99": {
+    "question": "O armazenamento é apenas de alimentos?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": true
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": false
+      }
+    ]
+  },
+  "5310-5/01": {
+    "question": "Na unidade ocorre armazenamento de produtos sujeitos a controle sanitário para definição de rota?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": false
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": true
+      }
+    ]
+  },
+  "5310-5/02": {
+    "question": "Na unidade ocorre armazenamento de produtos sujeitos a controle sanitário para definição de rota?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": false
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": true
+      }
+    ]
+  },
+  "9602-5/02": {
+    "question": "O estabelecimento realiza somente atividade de depilação a laser?",
+    "options": [
+      {
+        "value": "SIM",
+        "dispensaProjeto": true
+      },
+      {
+        "value": "NÃO",
+        "dispensaProjeto": false
+      }
+    ]
+  }
+}
